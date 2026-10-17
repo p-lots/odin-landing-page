@@ -1,0 +1,3 @@
+# odin-landing-page
+
+Landing page for a fictional business
